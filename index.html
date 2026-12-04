@@ -1,0 +1,445 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Discover The Coral House, a boutique hotel inspired by the west coast of Barbados.">
+    <title>The Coral House | Barbados</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- AI assistance is documented in AI-USAGE.md. -->
+
+    <div class="announcement">
+        A little escape on the west coast of Barbados
+    </div>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                The Coral House
+                <span class="brand-location">BARBADOS, WEST INDIES</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNav"
+                aria-controls="mainNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#story">Our Story</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#rooms">Stay</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#island">Island Life</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">Good to Know</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-island"
+                            data-bs-toggle="modal"
+                            data-bs-target="#bookingModal">
+                            Book Your Stay
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Homepage hero -->
+        <header class="hero">
+            <div class="container hero-content">
+                <p class="eyebrow">YOUR OWN LITTLE PIECE OF BARBADOS</p>
+                <h1>Somewhere to<br><em>slow down.</em></h1>
+                <p>Salt air, slow mornings, and a place to feel at home.</p>
+                <a href="#rooms" class="btn btn-light">
+                    Find Your Room
+                </a>
+            </div>
+        </header>
+
+        <!-- Hotel introduction -->
+        <section id="story" class="section-space">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-5">
+                        <p class="eyebrow">A NOTE FROM THE CORAL HOUSE</p>
+                        <h2>We're glad<br>you're here.</h2>
+                        <p>The Coral House is built around the simple things we love about island life. Breakfast outside, sandy feet, fresh flowers, and conversations that carry on long after dinner.</p>
+                        <p>We imagined a small retreat where the days belong entirely to you. No rush, no complicated plans, just Barbados at your own pace.</p>
+                        <p class="signature">See you by the sea.</p>
+                        <p class="small">— The Coral House</p>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <img src="images/hotel.jpg"
+                            class="img-fluid editorial-image"
+                            alt="A tropical boutique hotel surrounded by greenery">
+                        <p class="photo-caption">01 / A quieter kind of Caribbean escape</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rooms -->
+        <section id="rooms" class="section-space sand-section">
+            <div class="container">
+                <div class="row align-items-end mb-5">
+                    <div class="col-md-8">
+                        <p class="eyebrow">STAY WITH US</p>
+                        <h2>Room to breathe.</h2>
+                    </div>
+                    <div class="col-md-4">
+                        <p class="mb-0">Three different ways to make yourself at home.</p>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <article class="card room-card h-100">
+                            <img src="images/ocean-room.jpg"
+                                class="card-img-top"
+                                alt="Bright hotel bedroom overlooking the coast">
+
+                            <div class="card-body">
+                                <p class="eyebrow">01 / OCEAN VIEW</p>
+                                <h3>The Ocean Room</h3>
+                                <p>Wake up to soft morning light and the sound of the Caribbean Sea.</p>
+                                <p class="room-details">2 guests · King bed · Balcony</p>
+                                <button class="room-link"
+                                    data-room="The Ocean Room"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#bookingModal">
+                                    Enquire about this room →
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4">
+                        <article class="card room-card h-100">
+                            <img src="images/garden-room.jpg"
+                                class="card-img-top"
+                                alt="Comfortable bedroom with natural wood furnishings">
+
+                            <div class="card-body">
+                                <p class="eyebrow">02 / GARDEN VIEW</p>
+                                <h3>The Garden Room</h3>
+                                <p>A peaceful hideaway with natural textures and lush tropical surroundings.</p>
+                                <p class="room-details">2 guests · Queen bed · Terrace</p>
+                                <button class="room-link"
+                                    data-room="The Garden Room"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#bookingModal">
+                                    Enquire about this room →
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4">
+                        <article class="card room-card h-100">
+                            <img src="images/cottage.jpg"
+                                class="card-img-top"
+                                alt="Private tropical cottage with outdoor living space">
+
+                            <div class="card-body">
+                                <p class="eyebrow">03 / PRIVATE RETREAT</p>
+                                <h3>The Coral Cottage</h3>
+                                <p>A little more space for long stays, quiet evenings, and time together.</p>
+                                <p class="room-details">4 guests · 2 bedrooms · Patio</p>
+                                <button class="room-link"
+                                    data-room="The Coral Cottage"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#bookingModal">
+                                    Enquire about this room →
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Island experiences -->
+        <section id="island" class="section-space">
+            <div class="container">
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-7">
+                        <div id="islandGallery"
+                            class="carousel slide"
+                            aria-label="Island photography gallery">
+
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="images/beach.jpg"
+                                        class="d-block w-100 gallery-image"
+                                        alt="A peaceful tropical beach">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="images/dining.jpg"
+                                        class="d-block w-100 gallery-image"
+                                        alt="Fresh food served outdoors">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="images/sunset.jpg"
+                                        class="d-block w-100 gallery-image"
+                                        alt="Sunset over the Caribbean Sea">
+                                </div>
+                            </div>
+
+                            <button class="carousel-control-prev"
+                                type="button"
+                                data-bs-target="#islandGallery"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                                <span class="visually-hidden">Previous photo</span>
+                            </button>
+
+                            <button class="carousel-control-next"
+                                type="button"
+                                data-bs-target="#islandGallery"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                                <span class="visually-hidden">Next photo</span>
+                            </button>
+
+                        </div>
+                        <p class="photo-caption">02 / A few of our favourite island moments</p>
+                    </div>
+
+                    <div class="col-lg-5">
+                        <p class="eyebrow">BEYOND YOUR ROOM</p>
+                        <h2>Life a little<br>closer to the sea.</h2>
+                        <p>There is more to Barbados than its beautiful beaches. Discover fresh island cooking, little coastal villages, and evenings spent watching the sun disappear into the water.</p>
+
+                        <div class="experience">
+                            <h3>Morning swims</h3>
+                            <p>Start the day with a dip in the warm Caribbean water.</p>
+                        </div>
+
+                        <div class="experience">
+                            <h3>Something local</h3>
+                            <p>Enjoy fresh fish, seasonal fruit, and traditional Bajan flavours.</p>
+                        </div>
+
+                        <div class="experience">
+                            <h3>Unplanned afternoons</h3>
+                            <p>Take the scenic route and see where the island leads you.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Frequently asked questions -->
+        <section id="faq" class="section-space sand-section">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-4">
+                        <p class="eyebrow">BEFORE YOU ARRIVE</p>
+                        <h2>Good to know.</h2>
+                        <p>A few little details to help you settle in.</p>
+                    </div>
+
+                    <div class="col-lg-8">
+                        <div class="accordion accordion-flush" id="hotelFAQ">
+
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed"
+                                        type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#faqOne"
+                                        aria-expanded="false"
+                                        aria-controls="faqOne">
+                                        What time can I check in?
+                                    </button>
+                                </h3>
+                                <div id="faqOne"
+                                    class="accordion-collapse collapse"
+                                    data-bs-parent="#hotelFAQ">
+                                    <div class="accordion-body">
+                                        Check-in begins at 3 p.m. and check-out is at 11 a.m.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed"
+                                        type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#faqTwo"
+                                        aria-expanded="false"
+                                        aria-controls="faqTwo">
+                                        Is breakfast included?
+                                    </button>
+                                </h3>
+                                <div id="faqTwo"
+                                    class="accordion-collapse collapse"
+                                    data-bs-parent="#hotelFAQ">
+                                    <div class="accordion-body">
+                                        Yes. A light breakfast with fresh fruit, pastries, and coffee is included with every stay.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed"
+                                        type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#faqThree"
+                                        aria-expanded="false"
+                                        aria-controls="faqThree">
+                                        How close is the beach?
+                                    </button>
+                                </h3>
+                                <div id="faqThree"
+                                    class="accordion-collapse collapse"
+                                    data-bs-parent="#hotelFAQ">
+                                    <div class="accordion-body">
+                                        Our fictional hotel concept is designed around a short walk to the west coast shoreline.
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking call to action -->
+        <section class="closing-section text-center">
+            <div class="container">
+                <p class="eyebrow">THE ISLAND IS WAITING</p>
+                <h2>Come stay a little while.</h2>
+                <p>We'd love to welcome you to our little corner of Barbados.</p>
+                <button class="btn btn-outline-light"
+                    data-bs-toggle="modal"
+                    data-bs-target="#bookingModal">
+                    Plan Your Visit
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row align-items-center g-3">
+                <div class="col-md-6">
+                    <h2 class="footer-brand">The Coral House</h2>
+                    <p>Barbados, West Indies</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p>Designed for MI 349 · CSS Framework Exploration</p>
+                    <p class="small">A fictional hotel concept. Educational project, 2026.</p>
+                    <a href="AI-USAGE.md">AI Use Disclosure</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap booking modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1"
+        aria-labelledby="bookingTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-3" id="bookingTitle">
+                        Plan your stay.
+                    </h2>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <p>Tell us a little about your ideal island escape.</p>
+
+                    <form id="bookingForm" class="needs-validation" novalidate>
+
+                        <div class="mb-3">
+                            <label for="guestName" class="form-label">Your name</label>
+                            <input type="text" id="guestName" class="form-control" required>
+                            <div class="invalid-feedback">Please enter your name.</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email address</label>
+                            <input type="email" id="email" class="form-control" required>
+                            <div class="invalid-feedback">Please enter a valid email address.</div>
+                        </div>
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-6">
+                                <label for="arrival" class="form-label">Check-in</label>
+                                <input type="date" id="arrival" class="form-control" required>
+                                <div class="invalid-feedback">Select an arrival date.</div>
+                            </div>
+
+                            <div class="col-6">
+                                <label for="departure" class="form-label">Check-out</label>
+                                <input type="date" id="departure" class="form-control" required>
+                                <div class="invalid-feedback">Choose a later date.</div>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="roomType" class="form-label">Room preference</label>
+                            <select id="roomType" class="form-select" required>
+                                <option value="">Select a room</option>
+                                <option>The Ocean Room</option>
+                                <option>The Garden Room</option>
+                                <option>The Coral Cottage</option>
+                            </select>
+                            <div class="invalid-feedback">Please select a room.</div>
+                        </div>
+
+                        <button type="submit" class="btn btn-island w-100">
+                            Preview Enquiry
+                        </button>
+
+                        <p class="small mt-3 mb-0">
+                            Demonstration only. No real booking or payment is processed.
+                        </p>
+
+                        <div id="bookingMessage"
+                            class="alert alert-success mt-3 d-none"
+                            role="status"></div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
