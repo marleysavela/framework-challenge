@@ -1,0 +1,419 @@
+
+/* The Coral House
+   Custom styling for Bootstrap 5.3
+   AI assistance documented in AI-USAGE.md
+*/
+
+:root {
+    --palm: #263e35;
+    --linen: #f5f0e6;
+    --terracotta: #a4654e;
+    --sand: #e9e0d2;
+    --charcoal: #292924;
+
+    --bs-body-bg: var(--linen);
+    --bs-body-color: var(--charcoal);
+    --bs-border-radius: 0;
+    --bs-border-radius-sm: 0;
+    --bs-border-radius-lg: 0;
+    --bs-border-radius-xl: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    color: var(--palm);
+}
+
+h2 {
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    line-height: 1.15;
+    margin-bottom: 24px;
+}
+
+h3 {
+    font-size: 1.6rem;
+}
+
+section {
+    scroll-margin-top: 25px;
+}
+
+.announcement {
+    background-color: var(--palm);
+    color: var(--linen);
+    text-align: center;
+    padding: 8px 15px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.navbar {
+    background-color: var(--linen);
+    padding: 20px 0;
+    border-bottom: 1px solid #d9cbb5;
+}
+
+.navbar-brand {
+    font-size: 28px;
+    line-height: 1.2;
+}
+
+.brand-location {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 6px;
+}
+
+.nav-link {
+    color: var(--palm);
+    font-size: 14px;
+}
+
+.nav-link:hover {
+    color: var(--terracotta);
+}
+
+.btn,
+.card,
+.card-img-top,
+.form-control,
+.form-select,
+.modal-content,
+.accordion-item,
+.navbar-toggler,
+.alert {
+    border-radius: 0 !important;
+}
+
+.btn {
+    padding: 12px 24px;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    transition: background-color 0.2s ease,
+                color 0.2s ease;
+}
+
+.btn-island {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: var(--palm);
+    --bs-btn-border-color: var(--palm);
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: #39574b;
+    --bs-btn-hover-border-color: #39574b;
+    --bs-btn-active-color: #ffffff;
+    --bs-btn-active-bg: #1b3027;
+    --bs-btn-active-border-color: #1b3027;
+}
+
+.hero {
+    min-height: 75vh;
+    background-color: var(--palm);
+    background-image:
+        linear-gradient(90deg, rgba(0,0,0,0.58), rgba(0,0,0,0.10)),
+        url("images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.hero-content {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.hero h1 {
+    font-size: clamp(3.5rem, 7vw, 6.5rem);
+    color: white;
+    line-height: 1.03;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    max-width: 420px;
+}
+
+.hero .eyebrow {
+    color: white;
+}
+
+.hero .btn {
+    margin-top: 15px;
+    background-color: var(--linen);
+    color: var(--palm);
+    border: 1px solid var(--linen);
+}
+
+.hero .btn:hover {
+    background-color: var(--sand);
+}
+
+.eyebrow {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.3px;
+    color: var(--terracotta);
+    margin-bottom: 18px;
+}
+
+.section-space {
+    padding: 95px 0;
+}
+
+.sand-section {
+    background-color: var(--sand);
+}
+
+.signature {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: var(--palm);
+    font-size: 24px;
+    margin-top: 28px;
+    margin-bottom: 0;
+}
+
+.editorial-image {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+.photo-caption {
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    color: #665e53;
+    margin-top: 12px;
+}
+
+.room-card {
+    background: transparent;
+    border: none;
+}
+
+.room-card .card-img-top {
+    height: 275px;
+    object-fit: cover;
+}
+
+.room-card .card-body {
+    padding: 22px 0 15px;
+}
+
+.room-card h3 {
+    font-size: 26px;
+}
+
+.room-details {
+    font-size: 12px;
+    border-top: 1px solid #c8bba7;
+    padding-top: 12px;
+}
+
+.room-link {
+    background: none;
+    border: none;
+    border-bottom: 1px solid var(--palm);
+    color: var(--palm);
+    padding: 0 0 4px;
+    font-size: 13px;
+    text-align: left;
+}
+
+.room-link:hover {
+    color: var(--terracotta);
+    border-color: var(--terracotta);
+}
+
+.gallery-image {
+    height: 540px;
+    object-fit: cover;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    background-color: rgba(38, 62, 53, 0.8);
+    width: 45px;
+    height: 45px;
+    top: auto;
+    bottom: 15px;
+    opacity: 1;
+}
+
+.carousel-control-prev {
+    left: 15px;
+}
+
+.carousel-control-next {
+    right: 15px;
+}
+
+.experience {
+    border-top: 1px solid #d9cbb5;
+    padding-top: 15px;
+    margin-top: 20px;
+}
+
+.experience h3 {
+    font-size: 21px;
+    margin-bottom: 6px;
+}
+
+.experience p {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.accordion {
+    --bs-accordion-bg: transparent;
+    --bs-accordion-border-color: #c8bba7;
+    --bs-accordion-color: var(--charcoal);
+    --bs-accordion-btn-color: var(--palm);
+    --bs-accordion-active-bg: transparent;
+    --bs-accordion-active-color: var(--palm);
+    --bs-accordion-btn-focus-box-shadow: none;
+}
+
+.accordion-button {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    padding: 22px 0;
+}
+
+.accordion-body {
+    padding: 5px 0 22px;
+}
+
+.closing-section {
+    background-color: var(--palm);
+    color: var(--linen);
+    padding: 90px 20px;
+}
+
+.closing-section h2,
+.closing-section .eyebrow {
+    color: var(--linen);
+}
+
+.closing-section .btn {
+    margin-top: 15px;
+}
+
+footer {
+    padding: 40px 0;
+    border-top: 1px solid #d9cbb5;
+    font-size: 12px;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+footer a {
+    color: var(--palm);
+}
+
+.footer-brand {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.modal-content {
+    background-color: var(--linen);
+    border: none;
+}
+
+.modal-header,
+.modal-body {
+    padding: 25px;
+}
+
+.form-control,
+.form-select {
+    background-color: #fffdf8;
+    border: 1px solid #b9ae9b;
+    padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--palm);
+    box-shadow: 0 0 0 2px rgba(38, 62, 53, 0.15);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--terracotta);
+    outline-offset: 4px;
+}
+
+@media (max-width: 991px) {
+    .navbar-collapse {
+        padding-top: 20px;
+    }
+
+    .section-space {
+        padding: 65px 0;
+    }
+
+    .editorial-image,
+    .gallery-image {
+        height: 400px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero {
+        min-height: 65vh;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+
+    .navbar-brand {
+        font-size: 23px;
+    }
+
+    .editorial-image,
+    .gallery-image {
+        height: 300px;
+    }
+
+    .room-card .card-img-top {
+        height: 260px;
+    }
+
+    .section-space {
+        padding: 50px 0;
+    }
+
+    .closing-section {
+        padding: 65px 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .btn {
+        transition: none;
+    }
+}
